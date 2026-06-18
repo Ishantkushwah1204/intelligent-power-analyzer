@@ -1,0 +1,14 @@
+# Ignore private Firebase credentials
+src/main/resources/serviceAccountKey.json
+
+# Ignore compiled build outputs
+target/
+*.class
+
+# Ignore IDE-specific metadata
+.vscode/
+.idea/
+*.iml
+.settings/
+.project/
+.classpath
